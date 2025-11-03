@@ -1,0 +1,15 @@
+{
+  "compound_selection": [
+    {
+      "compound": {
+        "id": 2,
+        "name": "Ethanol",
+        "formula": "C2H6O",
+        "cas_number": "64-17-5",
+        "smiles": "CCO"
+      },
+      "properties": []
+    }
+  ],
+  "property_definitions": null
+}
