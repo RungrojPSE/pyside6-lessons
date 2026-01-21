@@ -1,0 +1,16 @@
+Step 1: Importing fortran_lstsq module...
+SUCCESS: Module imported!
+
+Step 2: Checking module contents...
+Available: ['solve_lstsq']
+
+Step 3: Testing solve_lstsq function...
+A shape: (5, 2)
+y shape: (5,)
+
+Step 4: Calling Fortran function...
+SUCCESS: Result = [2. 3.]
+Expected: [2.0, 3.0]
+Slope: 2.0000000000
+Intercept: 3.0000000000
+FAILED: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>

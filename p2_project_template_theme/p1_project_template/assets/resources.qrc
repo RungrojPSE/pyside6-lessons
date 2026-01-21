@@ -1,0 +1,12 @@
+<RCC>
+  <qresource prefix="ui-icons">
+    <file>../assets/icons/save.svg</file>
+    <file>../assets/icons/open.svg</file>
+  </qresource>
+  <qresource prefix="app-icons">
+    <file>../assets/images/logo.ico</file>
+  </qresource>
+  <qresource prefix="images">
+    <file>../assets/images/logo.png</file>
+  </qresource>
+</RCC>

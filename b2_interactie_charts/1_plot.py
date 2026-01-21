@@ -5,6 +5,7 @@
 import sys
 import pyqtgraph as pg
 from PySide6.QtWidgets import QApplication
+import numpy as np
 
 # Interactive Plot, zoom all, zoom x-axis, zoom y-axis, pan,
 app = QApplication(sys.argv)

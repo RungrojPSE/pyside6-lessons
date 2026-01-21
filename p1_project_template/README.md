@@ -1,5 +1,24 @@
 # Pyside Template
 
+## Build the application
+
+```bash
+pyinstaller --noconfirm app.spec
+
+# clean up
+./clean
+```
+
+## Add Logo, Images
+
+Add the assets in `assets` then convert into binary of python otherwise you have to set content into `app.spec` while compile into application
+
+```sh
+pyside6-rcc resources/resources.qrc -o resources/resources.py
+```
+
+## Getting Started
+
 In order to make the files can be run separately, and also can integration
 the files is created as
 
@@ -12,16 +31,7 @@ the files is created as
 
 ## Create resource
 
-```sh
-pyside6-rcc resources/resources.qrc -o resources/resources.py
-```
-
-## Create resource
-
 3. Create repository
-
-
-
 
 ```sh
 
@@ -54,16 +64,6 @@ models/            # Data processing, modeling calulating
 repositories/      # Data access layer (database/file repositories)
 utils/             # Utility/helper functions and modules
 views/             # UI components or templates (MVC pattern)
-
-
-
-
-
-
-
-
-
-
 
 
 

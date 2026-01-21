@@ -1,0 +1,35 @@
+{
+  "compound_selection": [
+    {
+      "compound": {
+        "id": 1,
+        "name": "Water",
+        "formula": "H2O",
+        "cas_number": "7732-18-5",
+        "smiles": "O"
+      },
+      "properties": []
+    },
+    {
+      "compound": {
+        "id": 2,
+        "name": "Ethanol",
+        "formula": "C2H6O",
+        "cas_number": "64-17-5",
+        "smiles": "CCO"
+      },
+      "properties": []
+    },
+    {
+      "compound": {
+        "id": 3,
+        "name": "Sodium chloride",
+        "formula": "NaCl",
+        "cas_number": "7647-14-5",
+        "smiles": null
+      },
+      "properties": []
+    }
+  ],
+  "property_definitions": null
+}
